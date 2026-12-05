@@ -4,7 +4,7 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 
 - Integration with the AGEPRO (Calculation Engine): Launching AGEPRO Models or running the binary from R. (#19)
   - **You Will Need to Install AGERPRO Calculation Engine on your system to work!!**
-  - **ageproWrapper**  <a href="#v1.0.0-note01" id="v1.0.0-disclose01"><sup>[^1]</sup></a> 
+  - **ageproWrapper**  <a href="#v1.0.0-note01" id="v1.0.0-disclose01"><sup>[1]</sup></a> 
     - Added option to log outputs from the AGEPRO calculation engine to text file. 
     - Added method to handle multiple methods to return the AGEPRO calculation Binary: user defined path, user `.Renvrion` variable **`AGEPRO_PATH`**, or the default fallback: AGEPRO subdirectory of the home (`~`).   (#127)
       - Added user environmental values (`.Renviron`) to store filepath of the AGEPRO calculation engine (`AGEPRO_PATH`) and output directory for logfiles (`LOG_OUTDIR`). 
@@ -22,7 +22,7 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 - Added classless agepro_model creation and import functions: `create_agepro_model` & `import_agepro_model` (#121) 
 
 - file.r
-   - Refactor file dialog manager code to handle Rconsole frontends (RStudio, Windows-Nativ, tcltk)  (#114). <a href="#v1.0.0-note2" id="v1.0.0-disclose02"><sup>[^2]</sup></a> 
+   - Refactor file dialog manager code to handle Rconsole frontends (RStudio, Windows-Nativ, tcltk)  (#114). <a href="#v1.0.0-note2" id="v1.0.0-disclose02"><sup>[2]</sup></a> 
       - File dialog functions now have `interactive()` checks to prevent them activated in non-interactive R sessions (tests).
       - Added cli Rconsole alert to a indicate file dialog window was opened. 
       - Added `force_tcltk` logical parameter if tcltk is preferred. 
@@ -52,7 +52,7 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
   - Updated warning messages to warn users loading `AGEPRO VERSION 4.0` input files to agepro models, that this format is not compatible with AGEPRO (calculation engine) version 4.25.
   - Added missing **[BOOTSTRAP]** header when importing AGEPRO input files. 
   - cli tweaks for keyword parameter consistency with the [AGEPRO Keyword Structure in the *AGEPRO Reference Manual*](https://nmfs-ost.github.io/agepro-ref-manual/table3_keyword-struct.html)
-  - added yes/no prompts, with the option for default values. <a href="#v1.0.0-note03" id="v1.0.0-disclose03"><sup>[^3]</sup></a> 
+  - added yes/no prompts, with the option for default values. <a href="#v1.0.0-note03" id="v1.0.0-disclose03"><sup>[3]</sup></a> 
 
 - Example Model: 
   - Replace **Hawaii_UKU** (`AGEPRO VERSION 4.0`) with [AGEPRO (Calculation Engine) version 4.25](https://github.com/noaa-pifsc/AGEPRO) Example 1 Input File (_REDFISH - RECRUITMENT MODEL 14_) and supporting Bootstrap file.
@@ -79,7 +79,7 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 - R script code reformatting with Air R formatter
 
 - bugfixes
-  - fix: Maintain notation for numerical values with large amount significant values, such as the recruitment scaling factor, from being converted to exponential/scentific notation. (#132, #131, #125). <a href="#v1.0.0-note04" id="v1.0.0-disclose04"><sup>[^4]</sup></a> 
+  - fix: Maintain notation for numerical values with large amount significant values, such as the recruitment scaling factor, from being converted to exponential/scentific notation. (#132, #131, #125). <a href="#v1.0.0-note04" id="v1.0.0-disclose04"><sup>[4]</sup></a> 
     - `write_inp()` writes numeric fields in decimal notation with a period decimal 
       separator, preserving text fields and restoring the caller's formatting options
       on success or error.
