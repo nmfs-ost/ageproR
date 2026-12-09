@@ -91,11 +91,15 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
   - typo fixes 
 
 > **Disclosure**:  
+> The Following items used Gemini Enterprise 3.1 as a coding assistant to help draft of these the logic structures. @efletcherPIFSC tested and valdated these possible cases and adapted this to fit within the existing R package structure: 
 > <ol>
->   <li value="1" id="#v1.0.0-note01"> Gemini Enterprise 3.1 Pro was used as an code assistant to help draft a prototype logic structure in handling multiple methods (via custom path, a user environmental value with `.Renvrion` or, default subdirectory fallback on the home directory) in passing the binary filepath value to help ease repeated usage of a R package. @efletcherPIFSC adapted this to fit with the existing R package structure. <a href="#v1.0.0-disclose01">↩</a></li>  
->   <li value="2" id="#v1.0.0-note02"> Gemini Enterprise 3.1 Pro was used as an code assistant to help draft logic handling with multiple R interactive interfaces (Rstudio, Windows-Native, TclTk) for the file dialog window manger. @efletcherPIFSC adapted this to fit within the existing R package structure. <a href="#v1.0.0-disclose02">↩</a>  </li>
->   <li value="3" id="#v1.0.0-note03"> Gemini Enterprise 3.1 Pro was used as an code assistant to help draft out the logic behind the yes no R prompt including the option of a default choice,  @efletcherPIFSC adapted this to fit within the existing R package structure. <a href="#v1.0.0-disclose03">↩</a></li>
->   <li value="4" id="#v1.0.0-note04"> Github Copilot was used as to automously branch, refactored the agepro_inp_model to include a procedure temporarily sets the users R's scientfic precsion format, added test cases, and a PR review (#130,#131). The changes made with #130-#132 were reverted for a solution that can be implmented within the ageproR package  (format_numeric_string) and is more compatible. Gemini Enterprise 3.1 Pro wad used as a code assistant to explain R's scientfic formatting logic and draft the logic behind  format_numeric_string. @efletcherPIFSC adapted this logic to replace the changes made with Github Copilot.<a href="#v1.0.0-disclose04">↩</a></li>
+>   <li value="1" id="#v1.0.0-note01"> Prototyped the logic strucutre handling with multiple methods (via custom path, a user environmental value with `.Renvrion` or, default subdirectory fallback on the home directory) in passing the binary filepath value to help ease repeated usage of a R package. <a href="#v1.0.0-disclose01">↩</a></li>  
+>   <li value="2" id="#v1.0.0-note02"> Logic for handling multiple R interactive interfaces (Rstudio, Windows-Native, TclTk) for the file dialog window manger. <a href="#v1.0.0-disclose02">↩</a> </li>
+>   <li value="3" id="#v1.0.0-note03"> Logic behind the yes/no R prompt including the optional default choice. <a href="#v1.0.0-disclose03">↩</a></li>
+> </ol>
+> The folllowing item used Github Pilot and Gemini Enterprise 3.1 
+> <ol>
+>   <li value="4" id="#v1.0.0-note04"> The following item was initially done with Github Copilot resolve a issue importing input data with large amount significant values (such as the recruitment scaling factor) from being converted to exponential/scentific notation: The inital solution was to temporarly set R's 'scipen' value. Github Copilot was used as to automously branch, refactored the agepro_inp_model to include a procedure temporarily sets the users R's scientfic precsion format, added test cases, and a PR review (#130, #131, #132). The changes made with #130-#132 were reverted in for another solution is more feasable to impelment in ageproR: format_numeric_string. Gemini Enterprise Pro 3.1 Pro was used as a coding assistant to explain R's scientfic formatting logic and prototype the logic behind format_numeric_string.  @efletcherPIFSC adapted this logic to replace the changes made with Github Copilot.<a href="#v1.0.0-disclose04">↩</a></li>
 > </ol>
 
 ---
