@@ -1,4 +1,4 @@
-# ageproR 1.0.0 (2026-11-00 prerelease)
+# ageproR 1.0.0 (2026-12-00 prerelease)
 
 This implements functionality with the AGEPRO calculation engine (#19). This update also include a function wrapper that create instances of agepro model classes, and one that imports data from AGEPRO input files to a new agepro model instance (#101). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
 
@@ -63,11 +63,12 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 
 - README changes : 
   - Remove references of "Developing R package"
+  - New logo <a href="#v1.0.0-note05" id="v1.0.0-disclose05"><sup>[5]</sup></a>
   - Added Sections: 
     - *Agepro Model Workflow Examples*
     - *Configure ageproR with the AGEPRO calculation engine*
     - *Launch Model* 
-  - Update all default input file format references to `AGEPRO VERSION 4.25`. **[AGEPRO v4.25 (Calculation Engine)](https://github.com/noaa-pifsc/AGEPRO/releases/tag/v4.25) will only launch models with the `AGEPRO VERSION 4.25` input file format**.
+   - Update all default input file format references to `AGEPRO VERSION 4.25`. **[AGEPRO v4.25 (Calculation Engine)](https://github.com/noaa-pifsc/AGEPRO/releases/tag/v4.25) will only launch models with the `AGEPRO VERSION 4.25` input file format**.
   - Format detailed and informative code comments out of code blocks.
   - Updated Agepro Reference Manual link to (https://nmfs-ost.github.io/agepro-ref-manual/)
 
@@ -100,6 +101,10 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 > The folllowing item used Github Pilot and Gemini Enterprise 3.1 
 > <ol>
 >   <li value="4" id="#v1.0.0-note04"> The following item was initially done with Github Copilot resolve a issue importing input data with large amount significant values (such as the recruitment scaling factor) from being converted to exponential/scentific notation: The inital solution was to temporarly set R's 'scipen' value. Github Copilot was used as to automously branch, refactored the agepro_inp_model to include a procedure temporarily sets the users R's scientfic precsion format, added test cases, and a PR review (#130, #131, #132). The changes made with #130-#132 were reverted in for another solution is more feasable to impelment in ageproR: format_numeric_string. Gemini Enterprise Pro 3.1 Pro was used as a coding assistant to explain R's scientfic formatting logic and prototype the logic behind format_numeric_string.  @efletcherPIFSC adapted this logic to replace the changes made with Github Copilot.<a href="#v1.0.0-disclose04">↩</a></li>
+> </ol>
+> Google Nano Banana 3 and Gemini 4 Hydrogen was used do the following:
+> <ol>
+>   <li value="5" id="#v1.0.0-note05"> Google Nano Banana 3 references AGEPRO-GUI's program icon to generate the hexagon R package logo. Gemini 4 Hydrogen produced the image's accessibility text. <a href="#v1.0.0-disclose04">↩</a></li>
 > </ol>
 
 ---
