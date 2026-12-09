@@ -2,7 +2,7 @@
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-# ageproR
+# ageproR <img src="man/figures/logo.png" alt="Hexagonal ageproR package logo for featuring a large white lowercase 'a' over a diagonal white line separating dark navy and bright blue halves, with 'ageproR' written below." align="right" width=250/>
 
 <!-- badges: start -->
 
