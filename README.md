@@ -12,12 +12,12 @@
 AGEPRO (Age Structured Projection Model) calculation engine.
 
 **ageproR** supercedes
-[AGEPRO-GUI](https://github.com/nmfs-ost/AGEPRO-GUI), but requires the
-binary from the Command Line based [AGEPRO Calculation Engine source
-code repo](https://github.com/noaa-pifsc/AGEPRO). See section
-*[Configuring ageproR with the AGEPRO calcuation
+[AGEPRO-GUI](https://nmfs-ost.github.io/noaa-fit/AGEPRO-GUI), but
+requires the [AGEPRO (Calculation
+Engine)](https://nmfs-ost.github.io/noaa-fit/AGEPRO) application. See
+section *[Configuring ageproR with the AGEPRO calcuation
 engine](#configuring-agepror-with-the-agepro-calcuation-engine)* for
-details.
+installation details.
 
 ## Note
 

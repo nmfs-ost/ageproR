@@ -21,10 +21,10 @@ knitr::opts_chunk$set(
 **ageproR** is a R-package designed to handle input data to and from 
 AGEPRO (Age Structured Projection Model) calculation engine. 
 
-**ageproR** supercedes [AGEPRO-GUI](https://github.com/nmfs-ost/AGEPRO-GUI), but requires the 
-binary from the Command Line based [AGEPRO Calculation Engine source code repo](https://github.com/noaa-pifsc/AGEPRO).
+**ageproR** supercedes [AGEPRO-GUI](https://nmfs-ost.github.io/noaa-fit/AGEPRO-GUI), but requires the 
+[AGEPRO (Calculation Engine)](https://nmfs-ost.github.io/noaa-fit/AGEPRO) application.
 See section _[Configuring ageproR with the AGEPRO calcuation engine](#configuring-agepror-with-the-agepro-calcuation-engine)_
-for details.
+for installation details.
 
 ## Note
 
