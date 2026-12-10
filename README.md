@@ -19,7 +19,7 @@ section *[Configuring ageproR with the AGEPRO calcuation
 engine](#configuring-agepror-with-the-agepro-calcuation-engine)* for
 installation details.
 
-## Note
+### Note
 
 These features will be implemented in future **ageproR** updates.
 
@@ -28,9 +28,9 @@ These features will be implemented in future **ageproR** updates.
 - Empirical Cumulative Distribution Factor for w/ Linear Decline to Zero
 - Markov Matrix Recruitment Model
 
-## AGEPRO input file format
+## AGEPRO input file format (`*.inp`)
 
-**ageproR** is compatible with the AGEPRO input file formats
+**ageproR** is compatible with the following AGEPRO input file formats:
 `AGEPRO VERSION 4.0` & `AGEPRO VERSION 4.25`. By default, **ageproR**
 saves AGEPRO input files in the `AGEPRO VERSION 4.25` format.
 
