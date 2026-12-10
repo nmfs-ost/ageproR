@@ -3,10 +3,10 @@
 This implements functionality with the AGEPRO calculation engine (#19). This update also include a function wrapper that create instances of agepro model classes, and one that imports data from AGEPRO input files to a new agepro model instance (#101). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
 
 - Integration with the AGEPRO (Calculation Engine): Launching AGEPRO Models or running the binary from R. (#19)
-  - **You Will Need to Install AGERPRO Calculation Engine on your system to work!!**
+  - **You Will Need to Install [AGERPRO (Calculation Engine)](https://nmfs-ost.github.io/noaa-fit/AGEPRO) on your system to work!!**
   - **ageproWrapper**  <a href="#v1.0.0-note01" id="v1.0.0-disclose01"><sup>[1]</sup></a> 
     - Added option to log outputs from the AGEPRO calculation engine to text file. 
-    - Added method to handle multiple methods to return the AGEPRO calculation Binary: user defined path, user `.Renvrion` variable **`AGEPRO_PATH`**, or the default fallback: AGEPRO subdirectory of the home (`~`).   (#127)
+    - Added method to handle multiple methods to return the AGEPRO calculation Binary: user defined path, user `.Renvrion` variable **`AGEPRO_PATH`**, or the default fallback: AGEPRO subdirectory of the home (`~`).  (#127)
       - Added user environmental values (`.Renviron`) to store filepath of the AGEPRO calculation engine (`AGEPRO_PATH`) and output directory for logfiles (`LOG_OUTDIR`). 
       - When **ageproR** loads and if `AGEPRO_PATH` is valid, prints out the path via packageStartupMessage. 
       - See README section *Configure ageproR with the AGEPRO calculation engine* for more detail context for using this method.
@@ -29,9 +29,9 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
    - moved `validate_filetype` from validate.R -> file.R (#113) 
    - fix: **agepro_model**: removed outdated option flag references when writing to input file (#109)
 
-- agepro_model:  Can now **print** the contents of its own agepro_model type class.  #82
+- agepro_model:  Can now **print** the contents of its own agepro_model type class. (#82)
   
-- case_id: 
+- case_id 
   - tweaks to format `case_id` keyword name value to inp_keyword `[CASEID]`  
   - Added method to "sanitize" **case_id** model name string as a filename, if `case_id` was used as an alternative method to create a **Model Job Name** for **launch_model**
 
@@ -54,14 +54,14 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
   - cli tweaks for keyword parameter consistency with the [AGEPRO Keyword Structure in the *AGEPRO Reference Manual*](https://nmfs-ost.github.io/agepro-ref-manual/table3_keyword-struct.html)
   - added yes/no prompts, with the option for default values. <a href="#v1.0.0-note03" id="v1.0.0-disclose03"><sup>[3]</sup></a> 
 
-- Example Model: 
+- Example Model 
   - Replace **Hawaii_UKU** (`AGEPRO VERSION 4.0`) with [AGEPRO (Calculation Engine) version 4.25](https://github.com/noaa-pifsc/AGEPRO) Example 1 Input File (_REDFISH - RECRUITMENT MODEL 14_) and supporting Bootstrap file.
     - This example input file allows AGEPRO output data to be "export(ed) as a R data object" (`*.rdat`)
   - Replaced the Hawaii_UKU example JSON input file, with the adaption of the **Example1 `AGEPRO VERSION 4.25`** agepro input file. 
   - Updated Tests, Example documentation, and README to use the **AGEPRO (Calcualation Engine) version 4.25 Example 1** model. 
     - Fixed code blocks (README, tests) to access Example1 files bundled inside the installed **ageproR** package via system calls (`system.file)`. (testthat fix:[#126](https://github.com/nmfs-ost/ageproR/issues/126)).
 
-- README changes : 
+- README changes 
   - Remove references of "Developing R package"
   - New logo <a href="#v1.0.0-note05" id="v1.0.0-disclose05"><sup>[5]</sup></a>
   - Added Sections: 
