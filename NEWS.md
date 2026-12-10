@@ -104,7 +104,7 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
 > </ol>
 > Google Nano Banana 3 and Gemini 4 Hydrogen was used do the following:
 > <ol>
->   <li value="5" id="#v1.0.0-note05"> Google Nano Banana 3 references AGEPRO-GUI's program icon to generate the hexagon R package logo. Gemini 4 Hydrogen produced the image's accessibility text. <a href="#v1.0.0-disclose04">↩</a></li>
+>   <li value="5" id="#v1.0.0-note05"> Google Nano Banana 3 references AGEPRO-GUI's program icon to generate the hexagon R package logo. Gemini 4 Hydrogen produced the image's accessibility text. <a href="#v1.0.0-disclose05">↩</a></li>
 > </ol>
 
 ---
