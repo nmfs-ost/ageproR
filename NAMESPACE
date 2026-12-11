@@ -71,7 +71,6 @@ importFrom(rlang,
   expr
 )
 importFrom(utils,
-  Filters,
   browseURL,
   capture.output,
   head

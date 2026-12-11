@@ -8,7 +8,6 @@
 #' @param force_tcltk Logical
 #'
 #' @importFrom checkmate assert_character
-#' @importFrom utils Filters
 #'
 #' @returns A Character vector representing the filepath of the chosen path from the file dialog.
 #' @keywords internal

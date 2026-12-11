@@ -6,7 +6,9 @@
 \alias{ageproR-package}
 \title{ageproR: R package interface for AGEPRO (Age Structured Projection Model) data}
 \description{
-Object-oriented data structures based on the input file format defined in the Age Structured Projection Model Reference Manual. Includes support modules for AGEPRO input file support, and experimental JSON input file format.
+\if{html}{\figure{logo.png}{options: style='float: right' alt='logo' width='120'}}
+
+Object-oriented interface for AGEPRO (Age Structured Projection Model) data structures, defined in the AGEPRO Reference Manual. Includes support modules for AGEPRO input file support, experimental JSON input file format, and integration with AGEPRO (calculation engine).
 }
 \seealso{
 Useful links:
