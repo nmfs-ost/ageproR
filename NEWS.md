@@ -1,3 +1,8 @@
+# ageproR 1.0.1 (2026-12-11)
+
+This is a hotfix update. See [ageproR version 1.0.0](https://github.com/nmfs-ost/ageproR/releases#release-v1.0.0) to see the list of the recent major changes.
+- fix: file.r: removed a non-exportable object `Filters` from package
+
 # ageproR 1.0.0 (2026-12-11)
 
 This implements functionality with the AGEPRO calculation engine (#19). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
