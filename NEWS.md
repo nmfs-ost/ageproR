@@ -1,25 +1,25 @@
-# ageproR 1.0.0 (2026-12-00 prerelease)
+# ageproR 1.0.0 (2026-12-11)
 
-This implements functionality with the AGEPRO calculation engine (#19). This update also include a function wrapper that create instances of agepro model classes, and one that imports data from AGEPRO input files to a new agepro model instance (#101). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
+This implements functionality with the AGEPRO calculation engine (#19). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
 
-- Integration with the AGEPRO (Calculation Engine): Launching AGEPRO Models or running the binary from R. (#19)
+- Integration with the AGEPRO (Calculation Engine): System call to run binary from R (**run_model**); or launch an AGEPRO Model class (**agepro_inp_model**) into AGEPRO via **launch_model**. (#19)
   - **You Will Need to Install [AGERPRO (Calculation Engine)](https://nmfs-ost.github.io/noaa-fit/AGEPRO) on your system to work!!**
   - **ageproWrapper**  <a href="#v1.0.0-note01" id="v1.0.0-disclose01"><sup>[1]</sup></a> 
     - Added option to log outputs from the AGEPRO calculation engine to text file. 
     - Added method to handle multiple methods to return the AGEPRO calculation Binary: user defined path, user `.Renvrion` variable **`AGEPRO_PATH`**, or the default fallback: AGEPRO subdirectory of the home (`~`).  (#127)
       - Added user environmental values (`.Renviron`) to store filepath of the AGEPRO calculation engine (`AGEPRO_PATH`) and output directory for logfiles (`LOG_OUTDIR`). 
       - When **ageproR** loads and if `AGEPRO_PATH` is valid, prints out the path via packageStartupMessage. 
-      - See README section *Configure ageproR with the AGEPRO calculation engine* for more detail context for using this method.
+      - See README section *Configure ageproR with the AGEPRO calculation engine* for more details using this method.
     - Consistent winslash ('/') when normalizing paths with `get_binary_path` and `get_logdir`
   - added **`run_model`**
     - Wrapper function to execute the AGEPRO Calculation Engine Binary with a AGEPRO Input File from R.
-  - added **`launch_model`**. 
+  - added **`launch_model`**. (#101)
     - Gathers the agepro model (**agepro_inp_model**), supporting bootstrap file and saves it in a **Job Directory**. Launches into AGEPRO (via **`run_model`**).  AGEPRO ouput file ouputs are saved to the **job directory** . This is functionally similar to the "*launch AGEPRO model*" command used in **AGEPRO-GUI**. 
     - **Job Directory** consists of a **Model Job Name** (and when `append_job_dt`is enabled: a underscore (`_`), and system datetime string in `YYYY-MM-DD_hh-mm-ss` format)
       - By default, **Model Job Name** uses input file `filename`, specfically the basename sans extension of **agepro_inp_model's** `inp_filepath`. To use the model's **CASE_ID**, pass parameter `type="case_id"` through **`launch_model`**. If that value is NULL or a blank string, then it will be `untitled`. Detailed context of **Model Job** in README
     - Code Documentation: Added link to [AGEPRO-GUI](https://nmfs-ost.github.io/noaa-fit/AGEPRO-GUI) 
 
-- Added classless agepro_model creation and import functions: `create_agepro_model` & `import_agepro_model` (#121) 
+- Added `create_agepro_model` & `import_agepro_model`: convenience functions for **agepro_inp_model** (or **agepro_json_model**) creation and import functions (#121) 
 
 - file.r
    - Refactor file dialog manager code to handle Rconsole frontends (RStudio, Windows-Nativ, tcltk)  (#114). <a href="#v1.0.0-note2" id="v1.0.0-disclose02"><sup>[2]</sup></a> 
@@ -69,13 +69,12 @@ This implements functionality with the AGEPRO calculation engine (#19). This upd
     - *Configure ageproR with the AGEPRO calculation engine*
     - *Launch Model* 
    - Update all default input file format references to `AGEPRO VERSION 4.25`. **[AGEPRO v4.25 (Calculation Engine)](https://github.com/noaa-pifsc/AGEPRO/releases/tag/v4.25) will only launch models with the `AGEPRO VERSION 4.25` input file format**.
-  - Format detailed and informative code comments out of code blocks.
-  - Updated Agepro Reference Manual link to (https://nmfs-ost.github.io/agepro-ref-manual/)
+   - Updated Agepro Reference Manual link to (https://nmfs-ost.github.io/agepro-ref-manual/)
 
 - Documentation
-   - NEWS.md: added parenthesis to the dates: Fixes an Positron markdown interpreter issue, intrperetating date as the "version" number.  
+   - NEWS.md: added parenthesis to the dates: Fixes an Positron markdown interpreter issue, interpretating date as the "version" number.  
    - Roxygen updated to 8.1.1
-   - Remove "internal" and utils R documentation Files (`*.Rd`) from ageproR-package help 
+   - Removed "internal" and utils R documentation Files (`*.Rd`) from ageproR-package help 
 
 - R script code reformatting with Air R formatter
 

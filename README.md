@@ -48,31 +48,32 @@ technical details.
 
 ## Installation
 
-You can install ageproR from the [NOAA Fisheries OST
-Repository](https://github.com/nmfs-ost/ageproR) with:
+To install the [latest release of
+**ageproR**](https://github.com/nmfs-ost/ageproR/releases/latest), use
+one of the following methods:
 
 ``` r
 # via `pak`
 install.packages("pak")
-pak::pkg_install("nmfs-ost/ageproR")
+pak::pkg_install("nmfs-ost/ageproR@*release")
 
 # alternative method
 install.packages("remotes")
-remotes::install_github("nmfs-ost/ageproR")
+remotes::install_github("nmfs-ost/ageproR@*release")
 ```
 
 ## Configuring ageproR with the AGEPRO calculation engine
 
-ageproR requires the command line based [AGEPRO Calculation
+**ageproR** requires the command line based [AGEPRO Calculation
 Engine](https://github.com/noaa-pifsc/AGEPRO) to run model projections.
 Download the [AGEPRO calculation engine
 binary](https://github.com/noaa-pifsc/AGEPRO/releases) at the NOAA-PIFSC
 github repository.
 
 Store the AGEPRO calculation engine binary to a folder location, this
-will be the directory path used to connect ageproR with AGEPRO with each
-model launch. For convenience, you can set an user-level R environmental
-variable.
+will be the directory path used to connect **ageproR** with AGEPRO with
+each model launch. For convenience, you can set an user-level R
+environmental variable.
 
 ### Open `.Renviron` file
 
@@ -101,7 +102,7 @@ Save the changes.
 ### Restart R and Verify
 
 **You must restart the R session** for the changes to make effect. Once
-R is restarted, load `ageproR`. If set correctly, you will see an
+R is restarted, load **ageproR**. If set correctly, you will see an
 confirmation message:
 
     library(ageproR)

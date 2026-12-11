@@ -1,17 +1,17 @@
 Package: ageproR
 Type: Package
 Title: R package interface for AGEPRO (Age Structured Projection Model) data 
-Version: 1.0.0-01
+Version: 1.0.0
 Authors@R: c( 
   person("Eric", "Fletcher", email = "eric.fletcher@noaa.gov", 
     role = c("aut", "cre")),
   person("Jon", "Brodziak", role = "aut")
   )
 Maintainer: Eric Fletcher <eric.fletcher@noaa.gov>
-Description: Object-oriented data structures based on the input file format 
-    defined in the Age Structured Projection Model Reference Manual. Includes 
-    support modules for AGEPRO input file support, and experimental JSON input 
-    file format.
+Description: Object-oriented interface for AGEPRO (Age Structured Projection 
+    Model) data structures, defined in the AGEPRO Reference Manual. Includes 
+    support modules for AGEPRO input file support, experimental JSON input 
+    file format, and integration with AGEPRO (calculation engine).
 URL: https://github.com/nmfs-ost/ageproR
 BugReports: https://github.com/nmfs-ost/ageproR/issues
 Depends:
