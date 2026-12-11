@@ -64,16 +64,16 @@ remotes::install_github("nmfs-ost/ageproR@*release")
 
 ## Configuring ageproR with the AGEPRO calculation engine
 
-ageproR requires the command line based [AGEPRO Calculation
+**ageproR** requires the command line based [AGEPRO Calculation
 Engine](https://github.com/noaa-pifsc/AGEPRO) to run model projections.
 Download the [AGEPRO calculation engine
 binary](https://github.com/noaa-pifsc/AGEPRO/releases) at the NOAA-PIFSC
 github repository.
 
 Store the AGEPRO calculation engine binary to a folder location, this
-will be the directory path used to connect ageproR with AGEPRO with each
-model launch. For convenience, you can set an user-level R environmental
-variable.
+will be the directory path used to connect **ageproR** with AGEPRO with
+each model launch. For convenience, you can set an user-level R
+environmental variable.
 
 ### Open `.Renviron` file
 
@@ -102,7 +102,7 @@ Save the changes.
 ### Restart R and Verify
 
 **You must restart the R session** for the changes to make effect. Once
-R is restarted, load `ageproR`. If set correctly, you will see an
+R is restarted, load **ageproR**. If set correctly, you will see an
 confirmation message:
 
     library(ageproR)
