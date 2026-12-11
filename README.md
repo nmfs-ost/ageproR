@@ -48,17 +48,18 @@ technical details.
 
 ## Installation
 
-You can install ageproR from the [NOAA Fisheries OST
-Repository](https://github.com/nmfs-ost/ageproR) with:
+To install the [latest release of
+**ageproR**](https://github.com/nmfs-ost/ageproR/releases/latest), use
+one of the following methods:
 
 ``` r
 # via `pak`
 install.packages("pak")
-pak::pkg_install("nmfs-ost/ageproR")
+pak::pkg_install("nmfs-ost/ageproR@*release")
 
 # alternative method
 install.packages("remotes")
-remotes::install_github("nmfs-ost/ageproR")
+remotes::install_github("nmfs-ost/ageproR@*release")
 ```
 
 ## Configuring ageproR with the AGEPRO calculation engine
