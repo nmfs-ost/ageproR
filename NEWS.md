@@ -2,7 +2,7 @@
 
 This implements functionality with the AGEPRO calculation engine (#19). Improvements were made to input file handling, and example dataset was updated to the **AGEPRO v4.25 (Calculation Engine)** Example 1 dataset.
 
-- Integration with the AGEPRO (Calculation Engine): Launching AGEPRO Models or running the binary from R. (#19)
+- Integration with the AGEPRO (Calculation Engine): System call to run binary from R (**run_model**); or launch an AGEPRO Model class (**agepro_inp_model**) into AGEPRO via **launch_model**. (#19)
   - **You Will Need to Install [AGERPRO (Calculation Engine)](https://nmfs-ost.github.io/noaa-fit/AGEPRO) on your system to work!!**
   - **ageproWrapper**  <a href="#v1.0.0-note01" id="v1.0.0-disclose01"><sup>[1]</sup></a> 
     - Added option to log outputs from the AGEPRO calculation engine to text file. 
@@ -19,7 +19,7 @@ This implements functionality with the AGEPRO calculation engine (#19). Improvem
       - By default, **Model Job Name** uses input file `filename`, specfically the basename sans extension of **agepro_inp_model's** `inp_filepath`. To use the model's **CASE_ID**, pass parameter `type="case_id"` through **`launch_model`**. If that value is NULL or a blank string, then it will be `untitled`. Detailed context of **Model Job** in README
     - Code Documentation: Added link to [AGEPRO-GUI](https://nmfs-ost.github.io/noaa-fit/AGEPRO-GUI) 
 
-- Added classless agepro_model creation and import functions: `create_agepro_model` & `import_agepro_model` (#121) 
+- Added `create_agepro_model` & `import_agepro_model`: convenience functions for **agepro_inp_model** (or **agepro_json_model**) creation and import functions (#121) 
 
 - file.r
    - Refactor file dialog manager code to handle Rconsole frontends (RStudio, Windows-Nativ, tcltk)  (#114). <a href="#v1.0.0-note2" id="v1.0.0-disclose02"><sup>[2]</sup></a> 
