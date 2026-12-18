@@ -12,7 +12,7 @@ Description: Object-oriented interface for AGEPRO (Age Structured Projection
     Model) data structures, defined in the AGEPRO Reference Manual. Includes 
     support modules for AGEPRO input file support, experimental JSON input 
     file format, and integration with AGEPRO (calculation engine).
-URL: https://github.com/nmfs-ost/ageproR
+URL: https://github.com/nmfs-ost/ageproR, https://noaa-fisheries-integrated-toolbox.r-universe.dev/ageproR
 BugReports: https://github.com/nmfs-ost/ageproR/issues
 Depends:
   R (>= 4.1.0)
