@@ -80,18 +80,19 @@ file_dialog <- function(
   # Windows native dialogs work with Postiron/Vs Code/Rgui
   # Using "All Files" Filter
   if (.Platform$OS.type == "windows") {
+    all_files_filter <- c("All files (*.*)", "*.*")
     if (type == "open") {
       path <- utils::choose.files(
         caption = msg_caption_open,
         multi = FALSE,
-        filters = Filters["All", ]
+        filters = all_files_filter
       )
     } else {
       path <- utils::choose.files(
         default = "untitled.inp",
         caption = msg_caption_save,
         multi = FALSE,
-        filters = Filters["All", ]
+        filters = all_files_filter
       )
     }
     #Check if user cancels file dialog window
