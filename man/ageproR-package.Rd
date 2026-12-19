@@ -14,6 +14,7 @@ Object-oriented interface for AGEPRO (Age Structured Projection Model) data stru
 Useful links:
 \itemize{
   \item \url{https://github.com/nmfs-ost/ageproR}
+  \item \url{https://noaa-fisheries-integrated-toolbox.r-universe.dev/ageproR}
   \item Report bugs at \url{https://github.com/nmfs-ost/ageproR/issues}
 }
 
